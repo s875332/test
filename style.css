@@ -1,0 +1,262 @@
+:root {
+  color-scheme: light;
+  font-family: "Segoe UI", "Noto Sans TC", "Microsoft JhengHei", sans-serif;
+  color: #202b3c;
+  background: #f5f7fb;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  min-width: 320px;
+  min-height: 100vh;
+  margin: 0;
+  padding: 64px 20px 32px;
+  background:
+    radial-gradient(ellipse at 50% 0, rgba(216, 228, 255, 0.6), transparent 48%),
+    #f5f7fb;
+}
+
+button,
+input {
+  font: inherit;
+}
+
+.app {
+  width: min(100%, 620px);
+  margin: 0 auto;
+}
+
+.page-header {
+  margin-bottom: 30px;
+  text-align: center;
+}
+
+.eyebrow {
+  margin: 0 0 10px;
+  color: #5472b8;
+  font-size: 0.82rem;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+}
+
+h1 {
+  margin: 0;
+  color: #1d2b45;
+  font-size: clamp(2rem, 7vw, 2.7rem);
+  letter-spacing: 0.04em;
+}
+
+.subtitle {
+  margin: 12px 0 0;
+  color: #718096;
+  font-size: 0.98rem;
+}
+
+.task-card {
+  padding: 30px;
+  border: 1px solid #e8edf5;
+  border-radius: 18px;
+  background: #fff;
+  box-shadow: 0 14px 40px rgba(37, 56, 90, 0.08);
+}
+
+.task-form {
+  display: flex;
+  gap: 10px;
+}
+
+.task-form input {
+  min-width: 0;
+  flex: 1;
+  padding: 13px 15px;
+  border: 1px solid #dce3ee;
+  border-radius: 10px;
+  outline: none;
+  color: #202b3c;
+  background: #fbfcfe;
+  transition: border-color 150ms ease, box-shadow 150ms ease;
+}
+
+.task-form input::placeholder {
+  color: #a0aabc;
+}
+
+.task-form input:focus {
+  border-color: #6684d2;
+  box-shadow: 0 0 0 3px rgba(102, 132, 210, 0.16);
+}
+
+.add-button {
+  flex-shrink: 0;
+  padding: 0 19px;
+  border: 0;
+  border-radius: 10px;
+  color: #fff;
+  background: #4e6fbd;
+  font-weight: 700;
+  cursor: pointer;
+  transition: background-color 150ms ease, transform 150ms ease;
+}
+
+.add-button:hover {
+  background: #3e5fa9;
+}
+
+.add-button:active {
+  transform: translateY(1px);
+}
+
+.add-button:focus-visible,
+.task-action:focus-visible {
+  outline: 3px solid rgba(78, 111, 189, 0.35);
+  outline-offset: 2px;
+}
+
+.form-message {
+  min-height: 20px;
+  margin: 7px 2px 0;
+  color: #bd4242;
+  font-size: 0.82rem;
+}
+
+.task-summary {
+  display: flex;
+  gap: 20px;
+  padding: 17px 2px 13px;
+  border-bottom: 1px solid #edf0f5;
+  color: #78859a;
+  font-size: 0.88rem;
+}
+
+.task-summary strong {
+  margin-left: 4px;
+  color: #394b6b;
+  font-size: 0.96rem;
+}
+
+.task-list {
+  display: grid;
+  gap: 9px;
+  margin: 0;
+  padding: 14px 0 0;
+  list-style: none;
+}
+
+.task-item {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  min-width: 0;
+  padding: 13px 12px;
+  border: 1px solid #edf0f5;
+  border-radius: 10px;
+  background: #fff;
+}
+
+.task-text {
+  min-width: 0;
+  flex: 1;
+  overflow-wrap: anywhere;
+  line-height: 1.5;
+}
+
+.task-item.is-complete .task-text {
+  color: #9aa4b3;
+  text-decoration: line-through;
+}
+
+.task-action {
+  flex-shrink: 0;
+  padding: 6px 9px;
+  border: 0;
+  border-radius: 7px;
+  color: #4e6fbd;
+  background: #eff3fc;
+  font-size: 0.82rem;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.task-action:hover {
+  background: #e3eaf9;
+}
+
+.task-action.delete-button {
+  color: #b44949;
+  background: #fff1f0;
+}
+
+.task-action.delete-button:hover {
+  background: #ffe4e2;
+}
+
+.empty-state {
+  margin: 0;
+  padding: 28px 8px 12px;
+  color: #98a2b2;
+  text-align: center;
+  font-size: 0.92rem;
+}
+
+.empty-state[hidden] {
+  display: none;
+}
+
+.page-footer {
+  margin-top: 22px;
+  color: #9aa4b3;
+  text-align: center;
+  font-size: 0.82rem;
+}
+
+.visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  clip-path: inset(50%);
+}
+
+@media (max-width: 480px) {
+  body {
+    padding: 42px 14px 24px;
+  }
+
+  .task-card {
+    padding: 21px 16px;
+    border-radius: 14px;
+  }
+
+  .task-form {
+    gap: 8px;
+  }
+
+  .task-form input {
+    padding: 12px 11px;
+    font-size: 0.9rem;
+  }
+
+  .add-button {
+    padding: 0 13px;
+    font-size: 0.9rem;
+  }
+
+  .task-item {
+    gap: 8px;
+    padding: 11px 9px;
+  }
+
+  .task-action {
+    padding: 6px 7px;
+    font-size: 0.76rem;
+  }
+}
