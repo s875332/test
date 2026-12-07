@@ -78,7 +78,7 @@
 6. 選擇檔案（File）→ 開啟資料夾（Open Folder），建立並開啟 `GitHub` 資料夾。開啟終端機（終端機 → New 終端機），再次執行 `git --version`。
 7. 開啟 Copilot Chat，確認可使用代理模式（Agent Mode）；若額度或登入有問題，請助教協助或改用其他 AI 手動貼入程式碼。
 
-詳細過程可參考影片 (影片只有畫面，沒有聲音)：https://www.youtube.com/playlist?list=PLdLLRZa4LXZg
+
 
 ### 首次 Git 身分設定（每台電腦通常只需一次）
 
